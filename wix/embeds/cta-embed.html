@@ -1,0 +1,70 @@
+<!--
+  Neon Chorus — Gradient CTA panel
+  Drop into a Wix HTML embed at the bottom of any page. Min height ~360px.
+-->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --grad:linear-gradient(120deg,#fff 0%,#d8e1ff 35%,#00f0ff 60%,#ff2fa8 100%);
+    --primary:linear-gradient(135deg,#00f0ff 0%,#8b5cf6 50%,#ff2fa8 100%);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:#05060a;color:#f4f5fa;font-family:"Inter",system-ui,sans-serif;min-height:100%}
+  .panel{
+    position:relative;border-radius:36px;padding:clamp(40px,6vw,80px) clamp(28px,5vw,64px);
+    overflow:hidden;border:1px solid rgba(255,255,255,.14);
+    background:
+      radial-gradient(700px 400px at 0% 0%,rgba(0,240,255,.2),transparent 60%),
+      radial-gradient(700px 400px at 100% 100%,rgba(255,47,168,.22),transparent 60%),
+      linear-gradient(180deg,#0a0c14,#06080f);
+    margin:24px auto;max-width:1240px;display:grid;gap:28px;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;font-family:"JetBrains Mono",monospace;
+    font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#00f0ff;
+    padding:8px 14px;border:1px solid rgba(255,255,255,.08);border-radius:999px;
+    background:rgba(0,240,255,.04);width:max-content;
+  }
+  .eyebrow::before{content:"";width:6px;height:6px;border-radius:50%;background:#00f0ff;box-shadow:0 0 10px #00f0ff}
+  h2{
+    font-family:"Space Grotesk",system-ui,sans-serif;font-size:clamp(36px,5.6vw,80px);
+    line-height:1.02;letter-spacing:-.03em;max-width:18ch;margin:0;
+    background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  h2 em{font-style:italic}
+  .ctas{display:flex;gap:12px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;
+    font-family:"Space Grotesk",system-ui,sans-serif;font-weight:600;font-size:15px;
+    border:1px solid transparent;text-decoration:none;cursor:pointer;
+    transition:transform .25s,box-shadow .25s,border-color .25s,color .25s;
+  }
+  .btn svg{width:16px;height:16px;transition:transform .25s}
+  .btn:hover svg{transform:translateX(3px)}
+  .primary{background:var(--primary);color:#06070d;box-shadow:0 8px 24px rgba(0,240,255,.25),0 8px 24px rgba(255,47,168,.18)}
+  .primary:hover{transform:translateY(-2px)}
+  .ghost{background:transparent;color:#f4f5fa;border-color:rgba(255,255,255,.14)}
+  .ghost:hover{border-color:#00f0ff;color:#00f0ff}
+</style>
+</head>
+<body>
+  <div class="panel">
+    <span class="eyebrow">Currently booking Q3 / Q4</span>
+    <h2>Got something worth making? <em>Let's talk.</em></h2>
+    <div class="ctas">
+      <a class="btn primary" href="/contact" target="_top">
+        Start a project
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+      </a>
+      <a class="btn ghost" href="mailto:hello@neonchorus.com" target="_top">hello@neonchorus.com</a>
+    </div>
+  </div>
+</body>
+</html>

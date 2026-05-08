@@ -1,0 +1,151 @@
+/* =============================================================================
+   Neon Chorus — Wix Studio site CSS
+   In Wix Studio, open the "Site CSS" panel (Code mode) and paste this. The
+   class names match the customClassList values used in masterPage.js / page
+   code, so visual states stay in sync with the rest of the site.
+   ============================================================================= */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap");
+
+:root {
+  --nc-ink:        #05060a;
+  --nc-fg:         #f4f5fa;
+  --nc-fg-mute:    #a7adbe;
+  --nc-fg-soft:    #6c7488;
+  --nc-line:       rgba(255, 255, 255, 0.08);
+  --nc-line-2:     rgba(255, 255, 255, 0.14);
+  --nc-cyan:       #00f0ff;
+  --nc-magenta:    #ff2fa8;
+  --nc-violet:     #8b5cf6;
+  --nc-grad-primary: linear-gradient(135deg, #00f0ff 0%, #8b5cf6 50%, #ff2fa8 100%);
+}
+
+/* Sticky-nav scroll state — applied by masterPage.js */
+.is-scrolled {
+  background-color: rgba(5, 6, 10, 0.72) !important;
+  backdrop-filter: saturate(160%) blur(14px);
+  -webkit-backdrop-filter: saturate(160%) blur(14px);
+  border-bottom: 1px solid var(--nc-line) !important;
+  transition: background-color .3s, backdrop-filter .3s, border-color .3s;
+}
+
+/* Active nav link */
+.nav-link {
+  color: var(--nc-fg-mute) !important;
+  transition: color .2s, background .2s;
+}
+.nav-link.is-active,
+.nav-link:hover {
+  color: var(--nc-fg) !important;
+  background: rgba(255, 255, 255, 0.04) !important;
+  border-radius: 999px;
+}
+
+/* Reveal helper — tag elements with the class "nc-reveal" in the editor */
+.nc-reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .9s cubic-bezier(.16,1,.3,1), transform .9s cubic-bezier(.16,1,.3,1);
+}
+.nc-reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Work-card span sizes (used by Repeater items) */
+.is-wide   { grid-column: span 4; }
+.is-half   { grid-column: span 3; }
+.is-narrow { grid-column: span 2; }
+
+/* Filter active state */
+.filter-btn.is-active {
+  background: var(--nc-grad-primary) !important;
+  color: #06070d !important;
+}
+
+/* Form status pill */
+.is-error {
+  color: #ff6b8b !important;
+}
+
+/* Optional global polish — only applies if you target body via Wix Studio */
+body {
+  background: var(--nc-ink) !important;
+  color: var(--nc-fg) !important;
+  font-family: "Inter", system-ui, sans-serif !important;
+}
+
+/* Headings — match the Space Grotesk display family */
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", system-ui, sans-serif !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* "Eyebrow" pill — apply class "nc-eyebrow" on text elements */
+.nc-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: "JetBrains Mono", ui-monospace, monospace !important;
+  font-size: 12px !important;
+  letter-spacing: .22em !important;
+  text-transform: uppercase !important;
+  color: var(--nc-cyan) !important;
+  padding: 8px 14px !important;
+  border: 1px solid var(--nc-line) !important;
+  border-radius: 999px !important;
+  background: rgba(0, 240, 255, 0.04) !important;
+}
+
+/* Gradient-text helper */
+.nc-text-grad {
+  background: var(--nc-grad-primary) !important;
+  -webkit-background-clip: text !important;
+          background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Primary button — apply via "Custom Class" on Wix Button */
+.nc-btn-primary {
+  background: var(--nc-grad-primary) !important;
+  color: #06070d !important;
+  border: none !important;
+  border-radius: 999px !important;
+  font-family: "Space Grotesk", system-ui, sans-serif !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em !important;
+  box-shadow: 0 8px 24px rgba(0,240,255,.25), 0 8px 24px rgba(255,47,168,.18);
+  transition: transform .25s, box-shadow .25s;
+}
+.nc-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 40px rgba(0,240,255,.35), 0 14px 40px rgba(255,47,168,.25);
+}
+
+/* Ghost button */
+.nc-btn-ghost {
+  background: transparent !important;
+  border: 1px solid var(--nc-line-2) !important;
+  color: var(--nc-fg) !important;
+  border-radius: 999px !important;
+  font-family: "Space Grotesk", system-ui, sans-serif !important;
+  font-weight: 600 !important;
+  transition: border-color .25s, color .25s, box-shadow .25s;
+}
+.nc-btn-ghost:hover {
+  border-color: var(--nc-cyan) !important;
+  color: var(--nc-cyan) !important;
+  box-shadow: 0 0 24px rgba(0,240,255,.45);
+}
+
+/* Card — apply on Container */
+.nc-card {
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.015)) !important;
+  border: 1px solid var(--nc-line) !important;
+  border-radius: 24px !important;
+  transition: transform .35s, border-color .35s, background .35s;
+}
+.nc-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--nc-line-2) !important;
+}

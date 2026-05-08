@@ -1,0 +1,64 @@
+// =============================================================================
+// Neon Chorus — Backend: contact inquiry handler
+// Path in Wix: Backend → contact.jsw
+//
+// Sends the form payload as a triggered email via wix-crm-backend's contacts +
+// triggered emails module. Configure a triggered email named "neon-inquiry" in
+// the Wix dashboard and update TRIGGERED_EMAIL_ID below.
+// =============================================================================
+
+import { triggeredEmails } from 'wix-crm-backend';
+import { contacts } from 'wix-crm-backend';
+
+const TRIGGERED_EMAIL_ID = 'neon-inquiry'; // <-- create in Wix dashboard
+
+export async function sendInquiry({ name, email, project, budget, message }) {
+  // 1. Upsert the contact so future automations have somewhere to land
+  let contactId;
+  try {
+    const result = await contacts.appendOrCreateContact({
+      name: { first: name },
+      emails: [{ email, primary: true, tag: 'MAIN' }]
+    });
+    contactId = result.contactId;
+  } catch (e) {
+    // Non-fatal — we still try to send the triggered email below.
+    console.warn('appendOrCreateContact failed', e);
+  }
+
+  // 2. Fire the triggered email to the studio inbox.
+  if (contactId) {
+    await triggeredEmails.emailContact(TRIGGERED_EMAIL_ID, contactId, {
+      variables: {
+        name,
+        email,
+        project: prettyProject(project),
+        budget:  prettyBudget(budget),
+        message
+      }
+    });
+  }
+
+  return { ok: true };
+}
+
+function prettyProject(v) {
+  return ({
+    album:    'Album / single rollout',
+    video:    'Music video / film',
+    brand:    'Brand identity',
+    tour:     'Tour / live campaign',
+    site:     'Site / e-commerce',
+    strategy: 'Strategy / advisory',
+    other:    'Other'
+  })[v] || v || 'Unspecified';
+}
+function prettyBudget(v) {
+  return ({
+    'lt-10': 'Under $10k',
+    '10-25': '$10k – $25k',
+    '25-75': '$25k – $75k',
+    'gt-75': '$75k+',
+    'tbd':   'Not sure yet'
+  })[v] || v || 'Unspecified';
+}
