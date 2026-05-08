@@ -10,14 +10,13 @@ import wixLocation from 'wix-location';
 
 const VALUES = [
   { _id: 'v1', title: 'Real over scaled',  body: "We'd rather make one thing that means something than ten things that don't. Volume is the enemy of feel." },
-  { _id: 'v2', title: 'Craft over churn',  body: 'The best campaigns we\'ve shipped took weeks of listening before a single asset was built. We protect that time.' },
+  { _id: 'v2', title: 'Craft over churn',  body: "The best programs we've shipped took weeks of listening before a single asset was built. We protect that time." },
   { _id: 'v3', title: 'Direct over layered', body: "You'll work with the people making the work. Always. No account managers, no Slack-tag chains." }
 ];
 
 const TEAM = [
-  { _id: 't1', role: 'Founder · Creative Director', name: 'Marcus Vega',  bio: 'Fifteen years between music marketing, brand, and directing. Started Neon Chorus to reclaim the time real campaigns need.' },
-  { _id: 't2', role: 'Head of Content',             name: 'Aileen Park',  bio: 'Director and editor by trade, strategist by accident. Runs music videos, sessions, and short-form rollouts.' },
-  { _id: 't3', role: 'Head of Strategy',            name: 'Dani Reeves',  bio: 'Former label A&R turned campaign strategist. Builds the rollout calendars and pitch decks that make releases land.' }
+  { _id: 't1', role: 'Co-founder · Strategy & Content', name: '[Your name]',     bio: 'Career background spanning Rivals.com (ex-Yahoo!), Mutual of Omaha, and content programs for B2B and consumer brands. Leads strategy, content, and SEO + GEO.' },
+  { _id: 't2', role: 'Co-founder · Brand & Social',     name: "[Partner's name]", bio: 'Editor and brand-builder behind social video work for L.A. Vintage Gear, James Tyler Guitars, LovelySkin, and CompanyCam. Leads brand, social, and production.' }
 ];
 
 $w.onReady(function () {

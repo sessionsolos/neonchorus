@@ -2,7 +2,7 @@
 
 > Authentic creation in an artificial era.
 
-A complete redesign of [neonchorus.com](https://www.neonchorus.com/) — dark, sleek, neon-lit, music-industry-leaning. Built so it can drop into Wix's Developer Mode (Velo) at three different levels of depth, depending on how much you want to rebuild natively versus embed.
+A complete redesign of [neonchorus.com](https://www.neonchorus.com/) — dark, sleek, neon-lit. Positions Neon Chorus as a boutique digital marketing studio: content strategy, brand marketing, social video, SEO + GEO, performance, and advisory — for brands ranging from indie founders to the Fortune 500. Built so it can drop into Wix's Developer Mode (Velo) at three different levels of depth, depending on how much you want to rebuild natively versus embed.
 
 ## What's in this repo
 
@@ -80,9 +80,9 @@ The hero gradient is `linear-gradient(135deg, #00f0ff 0%, #8b5cf6 50%, #ff2fa8 1
 
 ## Pages
 
-- **Home** — Hero, capability marquee, six-up service grid, manifesto quote, four-stat strip, four-step process, four-card work preview, gradient CTA, footer.
-- **Our Work** — Filter pills, eight-card asymmetric grid, gradient CTA.
-- **About** — Story split (visual + copy), three-up values, three-up team grid, CTA.
+- **Home** — Hero, capability marquee, six-up service grid (Content / Brand / Social / SEO + GEO / Performance / Advisory), manifesto quote, four-stat strip, four-step process, four-card work preview (Mutual of Omaha, LovelySkin, CompanyCam, Rivals.com), gradient CTA, footer.
+- **Our Work** — Filter pills (Content / Brand / Social / SEO+GEO / Performance), eight-card asymmetric grid with real past partners, gradient CTA.
+- **About** — Story split (visual + copy), three-up values, two-up co-founder grid, CTA.
 - **Contact** — Two-column layout: studio info on the left, full inquiry form on the right (name, email, project type, budget, message).
 
 All pages share the sticky-blur nav, the noise-grain backdrop, and the section-of-eyebrow + heading + lede pattern.

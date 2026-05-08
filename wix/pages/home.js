@@ -19,26 +19,26 @@
 import wixLocation from 'wix-location';
 
 const SERVICES = [
-  { _id: '01', num: '01 / Brand',     title: 'Identity & World',      desc: 'Names, marks, type systems, and the visual language that makes a project feel inevitable.', tags: ['Brand strategy','Logo & wordmark','Type & color','Style guides'] },
-  { _id: '02', num: '02 / Content',   title: 'Music & Video',          desc: "Performance films, music videos, EPK reels, and short-form that doesn't look like every other short-form.", tags: ['Music videos','Live sessions','Short-form / reels','Photo direction'] },
-  { _id: '03', num: '03 / Growth',    title: 'Release & Rollout',      desc: 'End-to-end release strategy: rollout calendar, asset systems, paid amplification, DSP pitching.', tags: ['Release campaigns','Paid social','DSP pitching','Tour marketing'] },
-  { _id: '04', num: '04 / Web',       title: 'Sites & Stores',         desc: 'Artist sites, EPKs, merch shops, and landing pages built fast — designed to convert without feeling like a funnel.', tags: ['Artist & band sites','Merch & e-comm','Landing pages','EPK platforms'] },
-  { _id: '05', num: '05 / Social',    title: 'Social Systems',         desc: 'Sustainable content systems that fit how an artist actually lives — not 30 reels a day, but the ones that move people.', tags: ['Channel strategy','Content production','Community ops','Analytics'] },
-  { _id: '06', num: '06 / Advisory',  title: 'Studio Advisory',        desc: 'Embedded strategy days for labels and management. We sit on your side of the table and leave a plan.', tags: ['Strategy sprints','Workshops','Audit & roadmap','Fractional CMO'] }
+  { _id: '01', num: '01 / Content',     title: 'Content Strategy',            desc: 'Editorial systems, content programs, and distribution plans built around the audience you actually want — not the one the algorithm hands you.', tags: ['Editorial systems','Content ops','Voice & narrative','Distribution'] },
+  { _id: '02', num: '02 / Brand',       title: 'Brand Marketing',             desc: 'Strategy, positioning, narrative, and identity that hold up across every surface — from a billboard to a 9-second reel.', tags: ['Brand strategy','Positioning & naming','Identity systems','Launch campaigns'] },
+  { _id: '03', num: '03 / Social',      title: 'Social Video & Optimization', desc: 'Short-form video editing, channel strategy, and the social ops that make a feed feel like a brand instead of a content treadmill.', tags: ['Short-form editing','Channel strategy','Production direction','Community ops'] },
+  { _id: '04', num: '04 / Search',      title: 'SEO + GEO',                   desc: "Organic search and generative engine optimization — earning the spot in Google's results AND getting cited inside ChatGPT, Perplexity, and Google AI Overviews.", tags: ['Technical SEO','Content SEO','GEO / AI visibility','Topic authority'] },
+  { _id: '05', num: '05 / Performance', title: 'Performance & Paid',          desc: 'Paid social, paid search, and the creative testing engine behind them. Numbers that move because the work behind them is good.', tags: ['Paid social & search','Creative testing','Conversion design','Measurement'] },
+  { _id: '06', num: '06 / Advisory',    title: 'Studio Advisory',             desc: 'Embedded strategy for marketing leaders and founders. We sit on your side of the table for a sprint and leave a plan you can run.', tags: ['Strategy sprints','Audit & roadmap','Workshops','Fractional CMO'] }
 ];
 
 const PROCESS = [
-  { _id: '01', step: 'Step 01', title: 'Listen', desc: 'We start with the music, the message, and the moment. Two weeks of conversations and references before we propose a single deliverable.' },
-  { _id: '02', step: 'Step 02', title: 'Plot',   desc: 'Then we map the campaign — calendar, channels, assets, budgets, metrics. You see exactly what we ship and why.' },
+  { _id: '01', step: 'Step 01', title: 'Listen', desc: 'We start with the brand, the audience, and the stakes. Two weeks of conversations and references before we propose a single deliverable.' },
+  { _id: '02', step: 'Step 02', title: 'Plot',   desc: 'Then we map the program — content calendar, channels, SEO targets, paid plan, metrics. You see exactly what we ship and why.' },
   { _id: '03', step: 'Step 03', title: 'Make',   desc: 'Production runs in tight sprints with weekly check-ins. Assets ship in batches so nothing waits on a single deliverable.' },
-  { _id: '04', step: 'Step 04', title: 'Tune',   desc: 'Once it\'s live we tune. Real numbers, real feedback, the willingness to scrap what isn\'t working — and amplify what is.' }
+  { _id: '04', step: 'Step 04', title: 'Tune',   desc: 'Once it\'s live we tune. Real numbers, real feedback, the willingness to scrap what isn\'t working — and double down on what is.' }
 ];
 
 const WORK_PREVIEW = [
-  { _id: 'jtw',   tag: 'Music · 2025',    title: 'James Tyler White — "Rooms"', meta: 'Identity, music videos, paid campaign', size: 'wide' },
-  { _id: 'lavg',  tag: 'Brand · 2025',    title: 'LAVG',                         meta: 'Identity & website',                    size: 'narrow' },
-  { _id: 'tour',  tag: 'Campaign · 2024', title: 'Heartland Tour Series',        meta: 'Regional tour marketing',               size: 'half'   },
-  { _id: 'lumen', tag: 'Site · 2024',     title: 'Lumen Records',                meta: 'Label site & catalog',                  size: 'half'   }
+  { _id: 'mutual', tag: 'Financial services · Fortune 500', title: 'Mutual of Omaha', meta: 'Content strategy & production',     size: 'wide'   },
+  { _id: 'lovely', tag: 'Beauty / DTC',                     title: 'LovelySkin',      meta: 'Content engine & digital strategy', size: 'narrow' },
+  { _id: 'cc',     tag: 'SaaS · Construction tech',         title: 'CompanyCam',      meta: 'Content strategy & SEO',            size: 'half'   },
+  { _id: 'rivals', tag: 'Sports media · ex-Yahoo!',         title: 'Rivals.com',      meta: 'Digital marketing & growth',        size: 'half'   }
 ];
 
 $w.onReady(function () {

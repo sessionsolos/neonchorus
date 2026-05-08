@@ -10,23 +10,23 @@
 import wixLocation from 'wix-location';
 
 const ALL_WORK = [
-  { _id: 'jtw',   category: 'music',    tag: 'Music · Album · 2025', title: 'James Tyler White — "Rooms"', meta: 'Identity, three music videos, paid rollout', size: 'wide'   },
-  { _id: 'lavg',  category: 'brand',    tag: 'Brand · 2025',         title: 'LAVG',                         meta: 'Identity & web',                              size: 'narrow' },
-  { _id: 'tour',  category: 'campaign', tag: 'Campaign · 2024',      title: 'Heartland Tour Series',        meta: 'Regional tour marketing for 6 acts',         size: 'half'   },
-  { _id: 'lumen', category: 'web',      tag: 'Site · 2024',          title: 'Lumen Records',                meta: 'Label site, catalog, EPK platform',          size: 'half'   },
-  { _id: 'apex',  category: 'live',     tag: 'Live · 2024',          title: 'Apex Sessions',                meta: 'Live performance series',                     size: 'narrow' },
-  { _id: 'holl',  category: 'music',    tag: 'Music · Single · 2024',title: 'Hollow Drive — "Carry On"',    meta: 'Single rollout, music video, paid social',   size: 'wide'   },
-  { _id: 'dual',  category: 'brand',    tag: 'Brand · 2023',         title: 'Dual / Form',                  meta: 'Studio identity & launch site',              size: 'half'   },
-  { _id: 'rnf',   category: 'campaign', tag: 'Campaign · 2023',      title: 'River North Festival',         meta: 'Festival branding & ticket campaign',         size: 'half'   }
+  { _id: 'mutual', category: 'content',  tag: 'Financial services · Fortune 500', title: 'Mutual of Omaha',          meta: 'Content strategy & production for an enterprise brand',  size: 'wide'   },
+  { _id: 'lovely', category: 'content',  tag: 'Beauty / DTC',                     title: 'LovelySkin',               meta: 'Content engine & digital strategy',                       size: 'narrow' },
+  { _id: 'cc',     category: 'seo',      tag: 'SaaS · Construction tech',         title: 'CompanyCam',               meta: 'Content strategy & SEO program',                          size: 'half'   },
+  { _id: 'rivals', category: 'perf',     tag: 'Sports media · ex-Yahoo!',         title: 'Rivals.com',               meta: 'Digital marketing & growth',                              size: 'half'   },
+  { _id: 'lavg',   category: 'social',   tag: 'Creator brand · Music gear',       title: 'L.A. Vintage Gear',        meta: 'Social video editing & channel ops',                      size: 'narrow' },
+  { _id: 'jtg',    category: 'social',   tag: 'Boutique guitars · Creator',       title: 'James Tyler Guitars',      meta: 'Social video & brand storytelling',                       size: 'wide'   },
+  { _id: 'arch',   category: 'brand',    tag: 'Architecture · B2B',               title: 'Architecture firms (NDA)', meta: 'Content & marketing strategy',                            size: 'half'   },
+  { _id: 'indie',  category: 'brand',    tag: 'Indie founders · Various',         title: 'Independent brands',       meta: 'Brand, content, and launch programs',                     size: 'half'   }
 ];
 
 const FILTERS = [
-  { btn: '#filterAll',      key: null       },
-  { btn: '#filterMusic',    key: 'music'    },
-  { btn: '#filterBrand',    key: 'brand'    },
-  { btn: '#filterCampaign', key: 'campaign' },
-  { btn: '#filterWeb',      key: 'web'      },
-  { btn: '#filterLive',     key: 'live'     }
+  { btn: '#filterAll',         key: null      },
+  { btn: '#filterContent',     key: 'content' },
+  { btn: '#filterBrand',       key: 'brand'   },
+  { btn: '#filterSocial',      key: 'social'  },
+  { btn: '#filterSeo',         key: 'seo'     },
+  { btn: '#filterPerformance', key: 'perf'    }
 ];
 
 $w.onReady(function () {
